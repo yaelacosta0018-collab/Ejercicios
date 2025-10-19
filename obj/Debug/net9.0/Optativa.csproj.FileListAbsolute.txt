@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\ProyectoOptativa\bin\Debug\net9.0\Optativa.exe
+C:\Users\ASUS\Desktop\ProyectoOptativa\bin\Debug\net9.0\Optativa.deps.json
+C:\Users\ASUS\Desktop\ProyectoOptativa\bin\Debug\net9.0\Optativa.runtimeconfig.json
+C:\Users\ASUS\Desktop\ProyectoOptativa\bin\Debug\net9.0\Optativa.dll
+C:\Users\ASUS\Desktop\ProyectoOptativa\bin\Debug\net9.0\Optativa.pdb
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\Optativa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\Optativa.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\Optativa.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\Optativa.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\Optativa.dll
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\refint\Optativa.dll
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\Optativa.pdb
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\Optativa.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\ProyectoOptativa\obj\Debug\net9.0\ref\Optativa.dll
